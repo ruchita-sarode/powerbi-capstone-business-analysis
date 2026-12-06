@@ -28,6 +28,7 @@ To complete this business scenario, I implemented the core techniques covered th
 ├── docs/               # Project documentation and PDF summary
 ├── powerbi/            # Final .pbix Power BI Desktop report file
 ├── report/        # High-resolution images of the final report pages
+├── LICENSE             # License
 └── README.md           # Project overview and setup instructions
 ```
 
