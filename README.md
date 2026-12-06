@@ -1,4 +1,4 @@
-# 📊 Power BI Data Analyst Capstone Project
+# 📊 Power BI Capstone: Business Analysis
 
 ## 📌 Overview
 This repository contains my final capstone project for the **Power BI Data Analyst Professional Certificate**. Built entirely in **Microsoft Power BI Desktop**, this project simulates a real-world business scenario to demonstrate my end-to-end ability to gather, clean, model, analyze, and visualize data for actionable business insights.
