@@ -27,7 +27,7 @@ To complete this business scenario, I implemented the core techniques covered th
 ├── data/               # Raw and cleaned datasets used in the project
 ├── docs/               # Project documentation and PDF summary
 ├── powerbi/            # Final .pbix Power BI Desktop report file
-├── screenshots/        # High-resolution images of the final report pages
+├── report/        # High-resolution images of the final report pages
 └── README.md           # Project overview and setup instructions
 ```
 
