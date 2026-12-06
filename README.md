@@ -1,24 +1,39 @@
 # 📊 Power BI Data Analyst Capstone Project
 
 ## 📌 Overview
-This repository contains my final capstone project for the **Power BI Data Analyst Professional Certificate**. The project simulates a real-world business environment, demonstrating my end-to-end ability to gather, clean, model, analyze, and visualize data to drive business insights.
-
-
+This repository contains my final capstone project for the **Power BI Data Analyst Professional Certificate**. Built entirely in **Microsoft Power BI Desktop**, this project simulates a real-world business scenario to demonstrate my end-to-end ability to gather, clean, model, analyze, and visualize data for actionable business insights.
 
 ---
 
-## 🎯 Project Scope & Demonstrated Skills
-To complete this business scenario, I applied the core competencies developed throughout the Professional Certificate:
+## 🎯 Core Competencies & Workflow
+To complete this business scenario, I implemented the core techniques covered throughout the Professional Certificate:
 
-* **Data Preparation (Excel):** Extracting data from multiple sources, followed by cleaning, transforming, and loading it for initial analysis.
-* **ETL & Power Query (Power BI):** Performing advanced data cleaning, shaping, and transformation workflows directly within Power BI.
-* **Data Modeling:** Designing efficient star-schema data models and establishing proper table relationships.
-* **DAX & Performance Optimization:** Writing Data Analysis Expressions (DAX) for custom measures and calculated columns while optimizing model performance.
-* **Data Visualization & Storytelling:** Building interactive, user-friendly reports and dashboards that highlight key patterns, trends, and actionable insights.
-* **Service & Monitoring:** Configuring data alerts to track critical business metrics proactively.
+* **Data Preparation (Excel):** Sourcing raw data from multiple files, followed by initial cleaning, transformation, and loading for analysis.
+* **ETL & Power Query (Power BI):** Performing advanced data cleaning, shaping, and transformation workflows within Power BI Desktop.
+* **Data Modeling:** Designing a relational star-schema data model and establishing accurate table relationships.
+* **DAX & Optimization:** Building custom calculations and measures using Data Analysis Expressions (DAX) while optimizing model performance.
+* **Report Design & Storytelling:** Creating intuitive, multi-page interactive reports with slicers, drill-throughs, and custom visuals to uncover patterns, track trends, and communicate actionable insights.
 
 ---
 
 ## 🛠️ Tools & Technologies
-* **Microsoft Power BI Desktop** (Power Query, Data Modeling, DAX, Reporting)
+* **Microsoft Power BI Desktop** (Power Query, Data Modeling, DAX, Interactive Reporting)
 * **Microsoft Excel** (Data Extraction & Initial Cleaning)
+
+---
+
+## 📁 Repository Structure
+```text
+├── data/               # Raw and cleaned datasets used in the project
+├── docs/               # Project documentation and PDF summary
+├── powerbi/            # Final .pbix Power BI Desktop report file
+├── screenshots/        # High-resolution images of the final report pages
+└── README.md           # Project overview and setup instructions
+```
+
+---
+
+## 🚀 How to View This Project
+1. **Clone the repository** or download the `.pbix` file from the `powerbi/` folder.
+2. **Open the file** using **Microsoft Power BI Desktop** (free to download from the Microsoft Store or official Power BI website).
+3. Navigate through the interactive report tabs, inspect the Data Model view, and review the DAX measures.
